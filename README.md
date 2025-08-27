@@ -1,2 +1,4 @@
 # apna-college-demo
-this is my first git repository-athore by ibraheem 
+this is my first git repository
+<br>
+-athore by ibraheem 
